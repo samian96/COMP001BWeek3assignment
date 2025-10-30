@@ -12,3 +12,7 @@ added developers notes
 -Update 4:
 added padding to aside, top and right.
 re adjusted sizing on main and aside
+- Update 5
+adjusted aside top padding
+deleted main-container not in use
+tested css in W3C Validator

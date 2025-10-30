@@ -19,7 +19,7 @@ aside {
 	float: left; 
 	width: 25%; /*adjust width to 30% of the page*/
 	padding-left: 20px;
-	padding-top: 20px;
+	padding-top: 10px;
 }
 
 footer {
@@ -51,8 +51,4 @@ nav {
 #copyright {
 	font-size: 80%;
 	padding-top: 20px; /*adds padding to the top by 20pixels*/
-}
-
-.main-container {
-
 }
