@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css?family=Rakkas|Sanchez&display=swap');
+
+/*
+	Fonts used:
+	font-family: 'Rakkas', cursive;
+	font-family: 'Sanchez', serif;
+*/
+
+body {
+	font-size: 16px;
+	font-family: 'Sanchez', serif;
+}
+
+h1, h2, h3 {
+	font-family: 'Rakkas', cursive;
+}
+
+aside {
+	float: left; 
+	width: 30%; /*adjust width to 30% of the page*/
+}
+
+footer {
+	clear: both;
+}
+
+header {
+	clear: both;
+}
+
+img {
+	max-width: 80%;
+}
+
+main {
+	float: left;
+	width: 50%; /*adjust width to 50% of the page*/
+	padding-right: 20px;
+}
+
+nav {
+	float: left;
+	width: 10%;
+	padding-right: 40px;
+}
+
+#copyright {
+	font-size: 80%;
+}

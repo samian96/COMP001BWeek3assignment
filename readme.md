@@ -1,0 +1,8 @@
+Edited by: Samuel Iannazzo
+Purpose: To Demonstrate how to properly use the float feature 
+UpdateLog:
+- Update 1:
+Added float to main, aside, and nav elements
+- Update 2:
+Created readme file *forgot to add it in the beginning
+Adjusted size of nav, main, and aside to fit the page
