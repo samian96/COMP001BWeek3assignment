@@ -21,11 +21,11 @@ aside {
 }
 
 footer {
-	clear: both;
+	clear: both; /*clears the footer so any floated elements do not get covered*/ 
 }
 
 header {
-	clear: both;
+	clear: both; /*clears the header so any floated elements do not get covered*/ 
 }
 
 img {
@@ -41,9 +41,10 @@ main {
 nav {
 	float: left;
 	width: 10%;
-	padding-right: 40px;
+	padding-right: 40px; /*adds padding to the right by 40 pixels, gives space between elements*/
 }
 
 #copyright {
 	font-size: 80%;
+	padding-top: 20px; /*adds padding to the top by 20pixels*/
 }
