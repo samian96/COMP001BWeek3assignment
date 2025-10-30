@@ -6,6 +6,9 @@ Added float to main, aside, and nav elements
 - Update 2:
 Created readme file *forgot to add it in the beginning
 Adjusted size of nav, main, and aside to fit the page
-- Update 3
+- Update 3:
 added clear to both header and footer so that floated elements do not cover 
 added developers notes
+-Update 4:
+added padding to aside, top and right.
+re adjusted sizing on main and aside

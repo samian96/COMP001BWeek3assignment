@@ -17,7 +17,9 @@ h1, h2, h3 {
 
 aside {
 	float: left; 
-	width: 30%; /*adjust width to 30% of the page*/
+	width: 25%; /*adjust width to 30% of the page*/
+	padding-left: 20px;
+	padding-top: 20px;
 }
 
 footer {
@@ -29,22 +31,28 @@ header {
 }
 
 img {
-	max-width: 80%;
+	max-width: 75%
 }
 
 main {
 	float: left;
-	width: 50%; /*adjust width to 50% of the page*/
+	width: 55%; /*adjust width to 50% of the page*/
 	padding-right: 20px;
+	margin: 5px;
 }
 
 nav {
 	float: left;
 	width: 10%;
 	padding-right: 40px; /*adds padding to the right by 40 pixels, gives space between elements*/
+	padding-top: 5px;
 }
 
 #copyright {
 	font-size: 80%;
 	padding-top: 20px; /*adds padding to the top by 20pixels*/
+}
+
+.main-container {
+
 }
